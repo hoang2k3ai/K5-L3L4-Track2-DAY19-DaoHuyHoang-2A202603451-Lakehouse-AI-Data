@@ -6,7 +6,7 @@
 - MSSV: 2A202603451
 - Lớp: K5 - L3/L4 - Track2
 - Repo bài nộp: https://github.com/hoang2k3ai/K5-L3L4-Track2-DAY19-DaoHuyHoang-2A202603451-Lakehouse-AI-Data
-- Commit được nộp: e8a3c28
+- Commit được nộp: 75eb2e3 (báo cáo) và e8a3c28 (code, log, manifest)
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.10, Windows (win32). Dùng môi trường ảo .venv. Cài pytest 8.4.2 và numpy 2.0.2 từ file lab/config/requirements.txt.
 
 ## 2. Tóm tắt cách làm
